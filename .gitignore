@@ -1,0 +1,19 @@
+﻿# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# ffmpeg
+.ffmpeg-bin/
+
+# Keyframe outputs
+keyframes_test/
+keyframes/
+
+# Heavy data files (videos & archives) - do not commit
+video/
+*.mp4
+*.zip
+
+# Heavy notebook with embedded outputs
+KeyFrameExtraction.ipynb
