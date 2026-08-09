@@ -1,0 +1,14 @@
+# OS & Virtual Environment
+.DS_Store
+.venv/
+__pycache__/
+
+# File nén & Dữ liệu video nặng
+data/
+video/
+keyframe/
+*.zip
+*.pdf
+
+# Embedded Repo (Notebook tự clone khi chạy)
+KeyframeExtractor/
